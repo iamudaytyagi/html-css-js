@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animated Gradient Border Card</title>
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #050508;
+}
+
+/* Card Outer Container */
+.card-container {
+  position: relative;
+  width: 300px;
+  height: 400px;
+  background: #111;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Rotating Gradient Effect */
+.card-container::before {
+  content: '';
+  position: absolute;
+  width: 180px;
+  height: 550px;
+  background: linear-gradient(#ff007f, #00d4ff);
+  animation: rotate 4s linear infinite;
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Card Inner Box */
+.card {
+  position: absolute;
+  inset: 4px; /* Border Thickness */
+  background: #0d0d13;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  z-index: 1;
+}
+
+.card h2 {
+  font-size: 24px;
+  letter-spacing: 1px;
+  color: #00d4ff;
+}
+
+.card p {
+  font-size: 14px;
+  color: #aaa;
+  margin-top: 8px;
+}
+
+  </style>
+</head>
+<body>
+
+  <div class="card-container">
+    <div class="card">
+      <h2>Udit Code</h2>
+      <p>Web & Game Developer</p>
+    </div>
+  </div>
+
+</body>
+</html>
